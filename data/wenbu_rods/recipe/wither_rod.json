@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": ["minecraft:fishing_rod", "minecraft:wither_skeleton_skull"],
+  "result": { "id": "wenbu_rods:wither_rod" }
+}

@@ -1,0 +1,9 @@
+{
+  "title": "itemGroup.wenbu_rods.wenbu_rods",
+  "icon": "wenbu_rods:tnt_rod",
+  "items": [
+    "wenbu_rods:tnt_rod",
+    "wenbu_rods:wither_rod",
+    "wenbu_rods:dog_rod"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": ["minecraft:fishing_rod", "minecraft:tnt"],
+  "result": { "id": "wenbu_rods:tnt_rod" }
+}

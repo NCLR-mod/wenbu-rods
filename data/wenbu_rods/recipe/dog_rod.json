@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": ["minecraft:fishing_rod", "minecraft:wolf_armor", "minecraft:bone"],
+  "result": { "id": "wenbu_rods:dog_rod" }
+}

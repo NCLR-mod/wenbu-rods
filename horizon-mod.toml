@@ -1,0 +1,13 @@
+id = "wenbu_rods"
+name = "Wenbu Rods"
+version = "0.5.0"
+description = "0.5.0：TNT 与凋零头生成高度降到玩家头顶 10 格，TNT 落地后爆炸；凋零头增至 4 波 120 颗并混合普通黑头与蓝色强化头，下落速度加快。"
+authors = ["NCLR mods"]
+api = "0.2"
+side = "both"
+capabilities = ["registries"]
+wasm_memory_mib = 128
+
+[wasm]
+sha512 = "ae4452b677cbc05db16b2c5dded83660b628a5a2d72419dfbbddd5ce8e42a306cd1d2affaf009e2a161f0b247584af68ef746fcd1c49c38ac4de25a3f259ad0e"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"

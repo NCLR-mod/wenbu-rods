@@ -1,0 +1,6 @@
+{
+  "template": "minecraft:fishing_rod",
+  "components": {
+    "minecraft:max_damage": 256
+  }
+}
